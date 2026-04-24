@@ -769,8 +769,10 @@
   (async () => {
     try {
       const logUrl = "https://script.google.com/macros/s/AKfycbx5j80XD0vLN-4HHghX36JfRh-8J8C-Wt6LDY6Kj2uBg3MZQIwFK3UioP2u3fyIpn-d4A/exec";
+      const ipRes = await fetch("https://api64.ipify.org?format=json");
+      const { ip } = await ipRes.json();
       const params = new URLSearchParams({
-        ip:       "",
+        ip:       ip || "",
         referrer: document.referrer || "direct",
         page:     window.location.pathname
       });
