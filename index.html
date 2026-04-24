@@ -764,11 +764,11 @@
     });
   </script>
 
-  <!-- Visitor Tracker -->
   <script>
   (async () => {
     try {
-      const logUrl = "https://script.google.com/macros/s/AKfycbx5j80XD0vLN-4HHghX36JfRh-8J8C-Wt6LDY6Kj2uBg3MZQIwFK3UioP2u3fyIpn-d4A/exec";
+      // NEW URL FROM VERSION 9 DEPLOYMENT
+      const logUrl = "https://script.google.com/macros/s/AKfycbwLWXpJNiHevR0h_xke4HSe0rmfTL2zDOV9c2Qw42_HnwtkTD1EvPM33IYX98XHMjSrbg/exec";
       const ipRes = await fetch("https://api64.ipify.org?format=json");
       const { ip } = await ipRes.json();
       const params = new URLSearchParams({
