@@ -104,6 +104,8 @@
       transition: all 0.2s ease-in-out;
       text-align: center;
       cursor: pointer;
+      display: inline-block;
+      text-decoration: none;
     }
 
     .retro-button:hover:not(:disabled) {
@@ -390,7 +392,6 @@
           <p class="max-w-3xl leading-relaxed mb-8" id="home-intro"></p>
           <div class="flex flex-wrap gap-4">
             <button class="retro-button" data-page-link="about">Learn More</button>
-            <!-- (Optional) point to cv.html viewer instead of direct download -->
             <a href="/cv/" class="retro-button">View CV</a>
           </div>
         </div>
@@ -416,7 +417,6 @@
                  class="w-full h-auto filter grayscale md:hover:grayscale-0 transition-all duration-300 cursor-pointer"
                  data-colorize>
           </div>
-          <!-- social links will render here -->
           <div class="flex justify-center gap-6 mt-4" id="social-links"></div>
         </div>
       </div>
@@ -434,17 +434,10 @@
       <h2 class="text-5xl mb-8">&gt; Experience</h2>
       <div class="space-y-8" id="experience-container"></div>
     </section>
-
-    <!--
-    <section id="projects" class="page-section hidden py-20 md:py-28">
-      <h2 class="text-5xl mb-8">&gt; Projects</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-container"></div>
-    </section>
-    -->
   </main>
 
   <footer class="text-center py-6 text-gray-500 text-xl">
-    <p>C:\&gt; Designed & Built by M. Furkan Karakaya, 2025</p>
+    <p>C:\&gt; Designed &amp; Built by M. Furkan Karakaya, 2025</p>
   </footer>
 
   <button id="theme-toggle" title="Toggle Theme">
@@ -487,19 +480,19 @@
             { journal: "J. of Autism and Dev. Disorders, 2025", title: "A systematic literature review of racial disproportionality in autism in the US", authors: "Kim, H., <strong class='text-cyan-300'>Karakaya, M. F.</strong>, Skinner, M., & Baker, D.", abstract: "In recent years, the Autism and Developmental Disabilities Monitoring Network has observed a shift in racial disparities in autism...These findings prompt a closer look into the causes and implications of these disparities, offering the underlying issues within the current diagnostic system and highlighting the need for further research to ensure equal educational opportunities regardless of disabilities and race/ethnicity." }
           ],
           wip: [
-            { type: "Working Paper", title: "A Computational Measurement for Party Cohesion:Ideological Congruence Score of Electoral Candidates", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: " This research note proposes and implements an innovative computational approach to measuring party cohesion and conceptualizes as the ideological congruence between party’s ideological platform (manifesto) and the discourses of each nominated candidates. Traditional approaches focus on party discipline that rely on roll-call vote, party unity score and survey-based measures based on subjective perception. Moving beyond the traditional approaches, this study conceptualize party cohesion as an outcome of candidate nomination process and introduces a method that uses sentence transformer language models to compute ideological congruence score based on quantifying semantic similarity between party manifestos and candidates’ public statements on X (Twitter). The proposed party cohesion measure, ideological congruence score (ICS) of electoral candidates, differentiates itself by capturing both elected and unelected candidates’ ideological congruence to their party and provides a scalable continuous measure that allows intraparty, interparty comparison across different party systems. This paper aims to fill the gap in the literature on party cohesion that relies on existing measurement approaches and maps out the details of the computational methodology with empirical illustrations from Turkey and the United States. This approach expands the empirical scope of party cohesion and opens new avenues for comparative party politics. ", image: "3.png" },
-            { type: "Working Paper", title: "A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy? An Ethnic Party from Turkey", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: "When and how do political parties implement the broad-appeal strategy? I argue that political parties use the broad-appeal strategy based on constituent composition across electoral districts. Political parties need to balance party cohesion and electoral competition when they implement the broad-appeal strategy. This study aims to fill the gap in the literature by going beyond the dichotomous approach of whether appealing to a broader audience harms party cohesion or not. I explore what explains variation in party cohesion based on the percentage of core supporters across electoral districts. Moreover, I present an innovative measurement for party cohesion to assess the effects of the broad-appeal strategy based on the candidates’ ideological congruence to party manifestos. The findings indicate that parties nominate ideologically more congruent candidates in electoral districts where the population percentage of core supporters is high and vice versa. To test the argument, I use an ethnic party from Turkey as a case to examine its broad-appeal nomination strategies for the 2015, 2018, and 2023 general elections." , image: "2.png" },
-            { type: "Working Paper", title: "How do Parties Implement Broad-Appeal Strategies in U.S. Congressional Elections?", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: "This article examines the extent to which the Democratic and Republican parties implement broad-appeal strategies in Congressional elections. American political parties are notorious for their internal diversity and lack of cohesion. Among the many factors affecting party cohesion in the U.S. is the single-member-district plurality method of election, which encourages candidates to tailor their electoral appeals to their geographic constituencies and tends to reduce ideological cohesion. At the same time, American parties can also appear to be more ideologically unified than one might expect, particularly in recent years as the nationalization of elections has increased. Here, we draw on a form of semantic text analysis to investigate the extent to which Democratic and Republican Party Congressional candidates are ideologically cohesive across electoral districts, as well as the extent to which party cohesion is shaped by the number of party supporters across electoral districts. We draw on a unique computational approach to estimate the ideological distance between party manifestos and each Congressional candidate’s political discourse scraped from their Twitter profiles in the 2016, 2018, 2020, and 2022 Congressional elections, regardless of candidates’ electoral victory or loser status. Our general expectation is that Congressional candidates running in electorally safe districts will be ideologically closer to their party than Congressional candidates running in competitive or volatile districts, where candidates are more likely to tailor their electoral appeals to the needs of the district. Our findings generally support this expectation. We do find less party cohesion in competitive, rather than safe, districts. These findings bear important implications for party strategies and ideological representation, suggesting that high numbers of safe districts encourage greater levels of party cohesion.", image: "1.png" },
+            { type: "Working Paper", title: "A Computational Measurement for Party Cohesion:Ideological Congruence Score of Electoral Candidates", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: " This research note proposes and implements an innovative computational approach to measuring party cohesion and conceptualizes as the ideological congruence between party's ideological platform (manifesto) and the discourses of each nominated candidates. Traditional approaches focus on party discipline that rely on roll-call vote, party unity score and survey-based measures based on subjective perception. Moving beyond the traditional approaches, this study conceptualize party cohesion as an outcome of candidate nomination process and introduces a method that uses sentence transformer language models to compute ideological congruence score based on quantifying semantic similarity between party manifestos and candidates' public statements on X (Twitter). The proposed party cohesion measure, ideological congruence score (ICS) of electoral candidates, differentiates itself by capturing both elected and unelected candidates' ideological congruence to their party and provides a scalable continuous measure that allows intraparty, interparty comparison across different party systems. This paper aims to fill the gap in the literature on party cohesion that relies on existing measurement approaches and maps out the details of the computational methodology with empirical illustrations from Turkey and the United States. This approach expands the empirical scope of party cohesion and opens new avenues for comparative party politics. ", image: "3.png" },
+            { type: "Working Paper", title: "A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy? An Ethnic Party from Turkey", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: "When and how do political parties implement the broad-appeal strategy? I argue that political parties use the broad-appeal strategy based on constituent composition across electoral districts. Political parties need to balance party cohesion and electoral competition when they implement the broad-appeal strategy. This study aims to fill the gap in the literature by going beyond the dichotomous approach of whether appealing to a broader audience harms party cohesion or not. I explore what explains variation in party cohesion based on the percentage of core supporters across electoral districts. Moreover, I present an innovative measurement for party cohesion to assess the effects of the broad-appeal strategy based on the candidates' ideological congruence to party manifestos. The findings indicate that parties nominate ideologically more congruent candidates in electoral districts where the population percentage of core supporters is high and vice versa. To test the argument, I use an ethnic party from Turkey as a case to examine its broad-appeal nomination strategies for the 2015, 2018, and 2023 general elections.", image: "2.png" },
+            { type: "Working Paper", title: "How do Parties Implement Broad-Appeal Strategies in U.S. Congressional Elections?", authors: "<strong class='text-cyan-300'>Karakaya, Muhammet Furkan</strong>", abstract: "This article examines the extent to which the Democratic and Republican parties implement broad-appeal strategies in Congressional elections. American political parties are notorious for their internal diversity and lack of cohesion. Among the many factors affecting party cohesion in the U.S. is the single-member-district plurality method of election, which encourages candidates to tailor their electoral appeals to their geographic constituencies and tends to reduce ideological cohesion. At the same time, American parties can also appear to be more ideologically unified than one might expect, particularly in recent years as the nationalization of elections has increased. Here, we draw on a form of semantic text analysis to investigate the extent to which Democratic and Republican Party Congressional candidates are ideologically cohesive across electoral districts, as well as the extent to which party cohesion is shaped by the number of party supporters across electoral districts. We draw on a unique computational approach to estimate the ideological distance between party manifestos and each Congressional candidate's political discourse scraped from their Twitter profiles in the 2016, 2018, 2020, and 2022 Congressional elections, regardless of candidates' electoral victory or loser status. Our general expectation is that Congressional candidates running in electorally safe districts will be ideologically closer to their party than Congressional candidates running in competitive or volatile districts, where candidates are more likely to tailor their electoral appeals to the needs of the district. Our findings generally support this expectation. We do find less party cohesion in competitive, rather than safe, districts. These findings bear important implications for party strategies and ideological representation, suggesting that high numbers of safe districts encourage greater levels of party cohesion.", image: "1.png" },
             { type: "Under Review", title: "Examining the Evolution of Online Tax and Fee Payment Systems", authors: "Jones, P. A., <strong class='text-cyan-300'>Karakaya, M. F.</strong>, & Reitano, V.", abstract: "Subnational governments around the world collect property taxes and user fees through digital and non-digital methods...Collectively, these findings provide evidence for governments adopting digital innovations that benefit citizens and public service provision." },
-            { type: "Working Paper", title: "Effects of Co-ethnic Terrorism on Ethnic Voting: Kurdish Voters in Turkey", authors: "<strong class='text-cyan-300'>Karakaya, M. F.</strong>" , abstract: " " },
+            { type: "Working Paper", title: "Effects of Co-ethnic Terrorism on Ethnic Voting: Kurdish Voters in Turkey", authors: "<strong class='text-cyan-300'>Karakaya, M. F.</strong>", abstract: " " },
             { type: "Working Paper", title: "Party Vote Share and Cost of Voting: The 2020 House of Representative Election", authors: "<strong class='text-cyan-300'>Karakaya, M. F.</strong>", abstract: " " }
           ]
         },
         experience: [
           { title: "Research Assistant", date: "Oct 2024 - Present", org: "Binghamton University", points: ["Supported research projects of faculties from various departments including Public Policy Department, Department of Teaching and Learning and Educational Leadership, Health and Wellness Department.", "Worked and co-authored with faculties from various departments focusing on improving quantitative methodology parts of research paper projects. Co-authored for multiple research paper projects."] },
-          { title: "Research Consultant", date: "Jan 2022 - Present", org: "Binghamton University Graduate School", points: ["Support +50 graduate students’ research projects regarding statistical modelling, and coding languages per semester.upport graduate students with their research regarding coding languages, including STATA, R programming, SQL, and Python.", "Design and deliver training workshops in coordination with all university departments." , "Lead organizational and administrative tasks and communication between the graduate school and all other departments."] },
+          { title: "Research Consultant", date: "Jan 2022 - Present", org: "Binghamton University Graduate School", points: ["Support +50 graduate students' research projects regarding statistical modelling, and coding languages per semester. Support graduate students with their research regarding coding languages, including STATA, R programming, SQL, and Python.", "Design and deliver training workshops in coordination with all university departments.", "Lead organizational and administrative tasks and communication between the graduate school and all other departments."] },
           { title: "Lecturer", date: "Dec 2024 - Jan 2025", org: "Political Science Department, Binghamton University", points: ["Self-designed and taught a comprehensive course on using Python for data analysis in social science, covering data cleaning, visualization, and statistical analysis.", "Improved skill of students in applying computational and statistical techniques to real-world social science problems, preparing them for data-driven research and policy-making."] },
-          { title: "Data Analyst", date: "Jan 2024 - Oct 2024", org: "Student Affairs Assessment and Solutions for Engagement, Binghamton University", points: ["Built and optimized extract, transform, load (ETL) pipelines, and integrating multi-source data for reports and analyses.", "Developed automated dashboards and created accurate, reproducible reports, visualizations for evidence-based decision making for the university administration. "] }
+          { title: "Data Analyst", date: "Jan 2024 - Oct 2024", org: "Student Affairs Assessment and Solutions for Engagement, Binghamton University", points: ["Built and optimized extract, transform, load (ETL) pipelines, and integrating multi-source data for reports and analyses.", "Developed automated dashboards and created accurate, reproducible reports, visualizations for evidence-based decision making for the university administration."] }
         ]
       };
 
@@ -516,7 +509,6 @@
 
         const socialLinksEl = document.getElementById('social-links');
         if (socialLinksEl) {
-          // NOTE: no .nav-link class; open in new tab; safe rel
           socialLinksEl.innerHTML = portfolioData.about.socials.map(s => `
             <a href="${s.url}" target="_blank" rel="noopener noreferrer"
                class="external-link text-gray-400 hover:text-blue-400 transform hover:scale-110 transition-transform"
@@ -529,7 +521,8 @@
         const wipContainer = document.getElementById('wip-container');
         if (wipContainer) {
           wipContainer.innerHTML = portfolioData.research.wip.map(p => {
-            const learnMoreBtn = p.abstract ? `<button class="retro-button learn-more-btn mt-4" data-title="${p.title.replace(/"/g, '&quot;')}" data-type="wip">Learn More</button>` : '';
+            const hasAbstract = p.abstract && p.abstract.trim().length > 1;
+            const learnMoreBtn = hasAbstract ? `<button class="retro-button learn-more-btn mt-4" data-title="${p.title.replace(/"/g, '&quot;')}" data-type="wip">Learn More</button>` : '';
             const imageHTML = p.image ? `<div class="md:col-span-1 flex items-center justify-center"><img src="${p.image}" alt="${p.title}" class="w-full h-auto"></div>` : '';
             const textColSpan = p.image ? 'md:col-span-2' : 'md:col-span-3';
             return `
@@ -596,7 +589,6 @@
           `<a href="#" data-page="${item.id}" class="nav-link block py-2">${item.name}</a>`
         ).join('');
 
-        // Mobile-only external links
         const externalLinks = [
           { name: 'GitHub', url: 'https://github.com/KarakayaBinghamton' },
           { name: 'Google Scholar', url: 'https://scholar.google.com/citations?user=YVgWtDMAAAAJ&hl=en&authuser=1' },
@@ -612,9 +604,6 @@
               </a>`).join('')}
           </div>`;
 
-        // SINGLE, SAFE DELEGATED HANDLER:
-        // Intercept ONLY internal SPA nav (data-page / data-page-link).
-        // All other links (including external) navigate normally.
         document.addEventListener('click', (e) => {
           const el = e.target.closest('a,button');
           if (!el) return;
@@ -625,10 +614,8 @@
             showPage(pageId);
             return;
           }
-          // No preventDefault here -> externals work on desktop & mobile
         });
 
-        // mobile menu toggle
         document.getElementById('mobile-menu-button')
           .addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
       };
@@ -677,7 +664,7 @@
         section.querySelectorAll('.retro-card').forEach((card, i) => {
           setTimeout(() => card.classList.add('is-visible'), i * 100);
         });
-      }
+      };
 
       const initIntersectionObserver = () => {
         const observer = new IntersectionObserver((entries) => {
@@ -715,7 +702,7 @@
         let article = (type === 'wip')
           ? portfolioData.research.wip.find(p => p.title === title)
           : portfolioData.research.published.find(p => p.title === title);
-        if (article && article.abstract) openModal(article.title, article.abstract);
+        if (article && article.abstract && article.abstract.trim().length > 1) openModal(article.title, article.abstract);
       });
 
       // Theme toggle
@@ -776,5 +763,26 @@
 
     });
   </script>
+
+  <!-- Visitor Tracker -->
+  <script>
+  (async () => {
+    try {
+      const geo = await fetch("https://ipapi.co/json/").then(r => r.json());
+      const logUrl = "https://script.google.com/macros/s/AKfycbx5j80XD0vLN-4HHghX36JfRh-8J8C-Wt6LDY6Kj2uBg3MZQIwFK3UioP2u3fyIpn-d4A/exec";
+      const params = new URLSearchParams({
+        ip:       geo.ip             || "",
+        city:     geo.city           || "",
+        region:   geo.region         || "",
+        country:  geo.country_name   || "",
+        org:      geo.org            || "",
+        referrer: document.referrer  || "direct",
+        page:     window.location.pathname
+      });
+      fetch(logUrl + "?" + params.toString());
+    } catch(e) {}
+  })();
+  </script>
+
 </body>
 </html>
