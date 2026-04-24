@@ -768,18 +768,13 @@
   <script>
   (async () => {
     try {
-      const geo = await fetch("https://freeipapi.com/api/json/").then(r => r.json());
       const logUrl = "https://script.google.com/macros/s/AKfycbx5j80XD0vLN-4HHghX36JfRh-8J8C-Wt6LDY6Kj2uBg3MZQIwFK3UioP2u3fyIpn-d4A/exec";
       const params = new URLSearchParams({
-        ip:       geo.ipAddress      || "",
-        city:     geo.cityName       || "",
-        region:   geo.regionName     || "",
-        country:  geo.countryName    || "",
-        org:      geo.ipType         || "",
-        referrer: document.referrer  || "direct",
+        ip:       "",
+        referrer: document.referrer || "direct",
         page:     window.location.pathname
       });
-      fetch(logUrl + "?" + params.toString());
+      fetch(logUrl + "?" + params.toString(), { mode: "no-cors" });
     } catch(e) {}
   })();
   </script>
