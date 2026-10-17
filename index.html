@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xI1o7xu/crTRi8DbQBghI7MJE+sy5BGNAhEkE5oMo+4='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://ipapi.co https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hmbDDmJagXd4xNLfdpXeJ6FIfVxT+JYrNZmJ3EpR1lc='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://ipapi.co https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Muhammet Furkan Karakaya | Data Scientist &amp; Quantitative Researcher, PhD</title>
   <meta name="description" content="Data scientist and quantitative researcher with a PhD in computational social science, working on NLP, causal inference, data engineering and AI.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://muhammetfurkankarakaya.com/">
   <meta name="author" content="Muhammet Furkan Karakaya">
-  <meta name="theme-color" content="#16163a">
+  <meta name="theme-color" content="#1c2238" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef2f9" media="(prefers-color-scheme: light)">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Muhammet Furkan Karakaya">
   <meta property="og:title" content="Muhammet Furkan Karakaya | Data Scientist &amp; Quantitative Researcher, PhD">
@@ -25,9 +26,9 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css">
-  <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}})();</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,7 +45,7 @@
       {"@type": "CollegeOrUniversity", "name": "Pennsylvania State University"},
       {"@type": "CollegeOrUniversity", "name": "Marmara University"}
     ],
-    "knowsAbout": ["Data science", "Machine learning", "Natural language processing", "Causal inference", "Data engineering", "Computational social science", "Survey research"],
+    "knowsAbout": ["Data science", "Machine learning", "Natural language processing", "Causal inference", "Data engineering", "Docker", "Kubernetes", "Linux", "Computational social science", "Survey research"],
     "sameAs": [
       "https://www.linkedin.com/in/muhammetfurkankarakaya",
       "https://github.com/KarakayaBinghamton",
@@ -53,186 +54,295 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true">
+  <span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span>
+  <span class="floater f1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19v-6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2zm0 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m0 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2z"/></svg></span>
+  <span class="floater f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.6a1 1 0 0 1 .7.3l5.4 5.4a1 1 0 0 1 .3.7V19a2 2 0 0 1-2 2z"/></svg></span>
+  <span class="floater f3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 20l4-16m4 4 4 4-4 4M6 16l-4-4 4-4"/></svg></span>
+  <span class="floater f4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 3.06A9 9 0 1 0 20.94 13H11z"/><path d="M20.49 9H15V3.51A9.03 9.03 0 0 1 20.49 9z"/></svg></span>
+  <span class="floater f5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12 15h5"/></svg></span>
+  <span class="floater f6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="9" cy="18" r="2"/><path d="M8 6.3l8 1.4M6.6 7.9l1.8 8.2M10.4 16.6l6.3-7"/></svg></span>
+</div>
 <header class="site-header">
-  <div class="wrap header-inner">
-    <a class="logo" href="/" aria-label="Muhammet Furkan Karakaya, home">M.F.K_</a>
-    <nav aria-label="Main">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">M.F.K<span aria-hidden="true">_</span><span class="sr-only"> (Muhammet Furkan Karakaya), home</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
-        <li class="nav-about"><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#research">Research</a></li>
+        <li><a href="#top" data-spy="home">Home</a></li>
+        <li><a href="#about" data-spy="about">About</a></li>
+        <li><a href="#experience" data-spy="experience">Experience</a></li>
+        <li><a href="#research" data-spy="research">Research</a></li>
         <li><a class="nav-cv" href="/cv/">CV</a></li>
       </ul>
     </nav>
-    <button class="theme-toggle" type="button" aria-label="Switch theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 14.5A9 9 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/></svg></button>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 14.5A9 9 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/></svg></button>
+    <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
 </header>
 <main id="main">
-  <section class="hero wrap" aria-labelledby="name">
-    <div>
+  <section class="hero wrap" id="home" aria-labelledby="name">
+    <div class="hero-text">
       <h1 class="name" id="name">Muhammet Furkan Karakaya<span class="cursor" aria-hidden="true">_</span></h1>
-      <p class="role">Data scientist and quantitative researcher<span>PhD, political science (computational social science)</span></p>
+      <p class="role"><span class="sr-only">Data scientist, quantitative researcher, computational social scientist with a PhD, and data engineering and AI developer.</span><span class="typed" aria-hidden="true" data-phrases="Data scientist|Quantitative researcher|Computational social scientist, PhD|Data engineering and AI developer">Data scientist and quantitative researcher</span><span class="caret" aria-hidden="true"></span></p>
       <p class="lede">I turn large, messy, multi-source data into measures and models people can trust. My doctoral research used large language models to measure how closely political candidates' posts match their party platforms. Today I build data pipelines and AI services at Foxconn Industrial Internet.</p>
       <div class="actions">
-        <a class="btn btn-solid" href="/cv/">View CV</a>
-        <a class="btn" href="mailto:karakaya@binghamton.edu">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/muhammetfurkankarakaya" rel="noopener" target="_blank">LinkedIn</a>
+        <a class="btn btn-primary" href="/cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View CV</a>
+        <a class="btn" href="mailto:karakaya@binghamton.edu" data-email-trigger data-address="karakaya@binghamton.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/muhammetfurkankarakaya" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.48 2.5 0 1 1-4.96 0 2.48 2.5 0 0 1 4.96 0zM.2 8h4.6v15H.2zM8.4 8h4.4v2.1h.06c.61-1.16 2.11-2.38 4.35-2.38 4.65 0 5.51 3.06 5.51 7.04V23h-4.6v-7.2c0-1.72-.03-3.93-2.39-3.93-2.4 0-2.77 1.87-2.77 3.8V23H8.4z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/KarakayaBinghamton" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <div class="email-menu" id="email-menu" hidden>
+          <p class="email-addr">karakaya@binghamton.edu</p>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=karakaya@binghamton.edu" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Write in Gmail</a>
+          <a href="https://outlook.office.com/mail/deeplink/compose?to=karakaya@binghamton.edu" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Write in Outlook</a>
+          <a href="mailto:karakaya@binghamton.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>Open your mail app</a>
+          <button type="button" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy the address</button>
+          <p class="copy-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>Software Developer, Data Engineering &amp; AI at Foxconn Industrial Internet</dd></div>
+        <div><dt>PhD</dt><dd>Political Science, Binghamton University, 2026</dd></div>
+        <div><dt>Focus</dt><dd>NLP, causal inference and data engineering</dd></div>
+      </dl>
     </div>
-    <figure class="portrait">
-      <img src="/profile.jpg" width="900" height="1200" fetchpriority="high"
-           alt="Muhammet Furkan Karakaya standing with arms crossed in front of computer monitors">
-    </figure>
+    <div class="hero-photo">
+      <button class="portrait" type="button" aria-pressed="false" aria-label="Show the photo in color">
+        <span class="portrait-frame"><img src="/profile.jpg" width="900" height="1200" fetchpriority="high"
+             alt="Muhammet Furkan Karakaya standing with arms crossed in front of computer monitors"></span>
+      </button>
+    </div>
   </section>
 
   <section id="about" class="section wrap" aria-labelledby="about-title">
-    <h2 class="section-title" id="about-title"><span class="prompt" aria-hidden="true">&gt; </span>About</h2>
-    <div class="prose">
-      <p>I am a data scientist and quantitative researcher with a PhD in political science from Binghamton University and 6+ years of experience in statistics, coding and applied computational research.</p>
-      <p>During my PhD I developed the Ideological Congruence Score (ICS), a text analysis method that uses large language model embeddings to measure how closely candidates' social media posts align with their party platforms. I built the whole pipeline myself, from collecting and preprocessing millions of posts to embedding, similarity scoring and validation, and applied it to U.S. House elections and to Turkey. You can read about it under <a href="#research">research</a>.</p>
-      <p>While studying, I worked as a data science consultant for the Graduate School, advising 50+ projects each semester for graduate students in engineering, the natural sciences and the social sciences, and I collaborated with faculty in public policy, health sciences and education on peer-reviewed publications.</p>
-      <p>At Foxconn Industrial Internet I work on data engineering and AI: automated pipelines and dashboards for teams in four countries, an on-premise LLM service, and the Linux, Windows and container infrastructure they run on. Details are in my <a href="#experience">experience</a> and <a href="/cv/">CV</a>.</p>
+    <div class="section-head">
+      <h2 class="section-title" id="about-title"><span class="prompt" aria-hidden="true">&gt; </span>About</h2>
+      <p>Six-plus years of statistics, coding and applied research, from a PhD to industry.</p>
     </div>
-
-    <h3 class="sub">Skills</h3>
-    <dl class="skills">
-      <dt>Statistics and methods</dt>
-      <dd>Causal inference (difference-in-differences, synthetic control, natural experiments), survey design and survey experiments, A/B testing, multilevel and panel models, time-series analysis and forecasting</dd>
-      <dt>Machine learning and NLP</dt>
-      <dd>LLM and sentence-transformer embeddings, semantic similarity, text classification, sentiment analysis, random forest, gradient boosting, clustering, web scraping</dd>
-      <dt>Data and systems engineering</dt>
-      <dd>ETL/ELT pipelines, data-quality checks and drift detection, dashboards, Docker, Kubernetes, Linux, Windows Server, macOS</dd>
-      <dt>Languages and tools</dt>
-      <dd>Python, R, SQL, STATA, Bash, PowerShell, Git, LaTeX, Tableau, Power BI</dd>
-    </dl>
-
-    <h3 class="sub">Education</h3>
-    <ul class="edu">
-      <li><span>PhD, Political Science (Computational Social Science), Binghamton University, SUNY</span><span class="meta">2026</span></li>
-      <li><span>MA, Political Science, University of Delaware</span><span class="meta">2021</span></li>
-      <li><span>MA, International Affairs, Pennsylvania State University</span><span class="meta">2018</span></li>
-      <li><span>BA, Economics, Marmara University, Istanbul</span><span class="meta">2012</span></li>
-    </ul>
+    <div class="section-body">
+      <div class="about-grid">
+        <div class="prose">
+          <p>I am a data scientist and quantitative researcher with a PhD in political science from Binghamton University and 6+ years of experience in statistics, coding and applied computational research.</p>
+          <p>During my PhD I developed the Ideological Congruence Score (ICS), a text analysis method that uses large language model embeddings to measure how closely candidates' social media posts align with their party platforms. I built the whole pipeline myself, from collecting and preprocessing millions of posts to embedding, similarity scoring and validation, and applied it to U.S. House elections and to Turkey. You can read about it under <a href="#research">research</a>.</p>
+          <p>While studying, I worked as a data science consultant for the Graduate School, advising 50+ projects each semester for graduate students in engineering, the natural sciences and the social sciences, and I collaborated with faculty in public policy, health sciences and education on peer-reviewed publications.</p>
+          <p>At Foxconn Industrial Internet I work on data engineering and AI: automated pipelines and dashboards for teams in four countries, an on-premise LLM service, and the Linux, Windows and container infrastructure they run on. Details are in my <a href="#experience">experience</a> and <a href="/cv/">CV</a>.</p>
+        </div>
+        <aside class="card reveal edu-card" aria-labelledby="edu-title">
+          <h3 id="edu-title">Education</h3>
+          <ul class="edu">
+            <li><span class="year">2026</span><span><strong>PhD, Political Science (Computational Social Science)</strong><span class="school">Binghamton University, SUNY</span></span></li>
+            <li><span class="year">2021</span><span><strong>MA, Political Science</strong><span class="school">University of Delaware</span></span></li>
+            <li><span class="year">2018</span><span><strong>MA, International Affairs</strong><span class="school">Pennsylvania State University</span></span></li>
+            <li><span class="year">2012</span><span><strong>BA, Economics</strong><span class="school">Marmara University, Istanbul</span></span></li>
+          </ul>
+        </aside>
+      </div>
+      <h3 class="sub">Skills</h3>
+      <div class="skills">
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Statistics and causal inference</h4>
+          <ul class="chips"><li>Causal inference</li><li>Difference-in-differences</li><li>Synthetic control</li><li>Natural experiments</li><li>Multilevel models</li><li>Panel data</li><li>Time series and forecasting</li><li>Maximum likelihood</li></ul>
+        </div>
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Machine learning, NLP and AI</h4>
+          <ul class="chips"><li>LLM embeddings</li><li>Sentence transformers</li><li>Semantic similarity</li><li>Text classification</li><li>Sentiment analysis</li><li>Random forest</li><li>Gradient boosting</li><li>Clustering</li><li>Neural networks</li><li>Prompt engineering</li><li>LLM-assisted workflows</li><li>On-premise LLM services</li></ul>
+        </div>
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Data engineering</h4>
+          <ul class="chips"><li>ETL/ELT pipelines</li><li>Multi-source integration</li><li>Deduplication and entity resolution</li><li>Data-quality checks</li><li>Drift detection</li><li>Automated dashboards</li><li>API data integration</li><li>Web scraping</li></ul>
+        </div>
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Systems and DevOps</h4>
+          <ul class="chips"><li>Docker</li><li>Kubernetes</li><li>Linux server administration</li><li>Windows Server</li><li>macOS</li><li>Bash and shell scripting</li><li>PowerShell</li><li>Git and GitHub</li><li>Containerized services</li><li>System design</li></ul>
+        </div>
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>Languages and tools</h4>
+          <ul class="chips"><li>Python</li><li>R</li><li>SQL</li><li>STATA</li><li>SPSS</li><li>SAS</li><li>JavaScript</li><li>HTML</li><li>LaTeX</li><li>Tableau</li><li>Power BI</li></ul>
+        </div>
+        <div class="card reveal skill-group">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Research design and UX</h4>
+          <ul class="chips"><li>Survey design</li><li>Survey experiments</li><li>A/B testing</li><li>UX research</li><li>Mixed methods</li><li>Data storytelling</li></ul>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="experience" class="section wrap" aria-labelledby="experience-title">
-    <h2 class="section-title" id="experience-title"><span class="prompt" aria-hidden="true">&gt; </span>Experience</h2>
-      <article class="entry">
-        <div class="entry-head"><h3>Foxconn Industrial Internet</h3><span class="place">Mount Pleasant, WI</span></div>
-        <div class="entry-sub"><span>Software Developer, Data Engineering &amp; AI</span><span>Jan 2026 – Present</span></div>
-        <ul>
-          <li>Build and automate Python data pipelines and dashboards that IT teams in the US, Taiwan, China and India use every day; automation cut the team&#x27;s reporting time by 45%.</li>
-          <li>Redefined how key metrics are counted after finding a headline figure inflated nearly threefold, and built a deduplicated, time-aware dataset of 300,000+ records with drift detection.</li>
-          <li>Designed and deployed an on-premise AI service that brings LLM-assisted workflows to office users within enterprise data-security constraints.</li>
-          <li>Design and run containerized services with Docker and Kubernetes on hardened Linux and Windows servers.</li>
-        </ul>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Binghamton University, Graduate School</h3><span class="place">Binghamton, NY</span></div>
-        <div class="entry-sub"><span>Data Science Consultant</span><span>Jan 2022 – Dec 2025</span></div>
-        <ul>
-          <li>Advised 50+ graduate students each semester, across engineering, the natural sciences and the social sciences, on statistical modeling, machine learning, causal inference and coding in Python and R.</li>
-          <li>Scoped ambiguous research problems into tractable analysis plans, executed or guided the analysis, and presented results to non-technical audiences.</li>
-          <li>Designed and delivered department-wide workshops on Python, R, statistical project design and reproducible analysis.</li>
-        </ul>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Binghamton University</h3><span class="place">Binghamton, NY</span></div>
-        <div class="entry-sub"><span>Research Assistant, Public Policy, Health Sciences and Education</span><span>Jan 2021 – May 2025</span></div>
-        <ul>
-          <li>Analyzed large-scale survey data with STATA, R and Python for faculty research on online tax and fee payment systems and on student mental health and diet, and conducted a systematic literature review on autism diagnosis.</li>
-          <li>Built automated data cleaning and analysis pipelines and co-authored peer-reviewed publications.</li>
-        </ul>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Binghamton University, Political Science Department</h3><span class="place">Binghamton, NY</span></div>
-        <div class="entry-sub"><span>Lecturer, PLSC 398: Social Data Analytics Using Python</span><span>Dec 2024 – Jan 2025</span></div>
-        <ul>
-          <li>Designed and taught an undergraduate course on cleaning, visualizing and modeling structured and unstructured data in Python.</li>
-        </ul>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Binghamton University, Student Affairs Assessment</h3><span class="place">Binghamton, NY</span></div>
-        <div class="entry-sub"><span>Data Analyst</span><span>Jan 2024 – Oct 2024</span></div>
-        <ul>
-          <li>Built ETL pipelines that integrate multi-source institutional data, and automated dashboards in R and Python for administrative planning.</li>
-        </ul>
-      </article>
+    <div class="section-head">
+      <h2 class="section-title" id="experience-title"><span class="prompt" aria-hidden="true">&gt; </span>Experience</h2>
+      <p>Industry, consulting, research and teaching.</p>
+    </div>
+    <div class="section-body">
+      <ol class="timeline">
+      <li class="tl-item">
+        <article class="card lift reveal tl-card">
+          <div>
+            <h3>Software Developer, Data Engineering &amp; AI</h3>
+            <p class="tl-org">Foxconn Industrial Internet</p>
+            <ul class="tl-meta"><li>Jan 2026 – Present</li><li>Mount Pleasant, WI</li></ul>
+          </div>
+          <ul class="tl-points">
+            <li>Build and automate Python data pipelines and dashboards that IT teams in the US, Taiwan, China and India use every day; automation cut the team&#x27;s reporting time by 45%.</li>
+            <li>Redefined how key metrics are counted after finding a headline figure inflated nearly threefold, and built a deduplicated, time-aware dataset of 300,000+ records with drift detection.</li>
+            <li>Designed and deployed an on-premise AI service that brings LLM-assisted workflows to office users within enterprise data-security constraints.</li>
+            <li>Design and run containerized services with Docker and Kubernetes on hardened Linux and Windows servers.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl-item">
+        <article class="card lift reveal tl-card">
+          <div>
+            <h3>Data Science Consultant</h3>
+            <p class="tl-org">Binghamton University, Graduate School</p>
+            <ul class="tl-meta"><li>Jan 2022 – Dec 2025</li><li>Binghamton, NY</li></ul>
+          </div>
+          <ul class="tl-points">
+            <li>Advised 50+ graduate students each semester, across engineering, the natural sciences and the social sciences, on statistical modeling, machine learning, causal inference and coding in Python and R.</li>
+            <li>Scoped ambiguous research problems into tractable analysis plans, executed or guided the analysis, and presented results to non-technical audiences.</li>
+            <li>Designed and delivered department-wide workshops on Python, R, statistical project design and reproducible analysis.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl-item">
+        <article class="card lift reveal tl-card">
+          <div>
+            <h3>Research Assistant, Public Policy, Health Sciences and Education</h3>
+            <p class="tl-org">Binghamton University</p>
+            <ul class="tl-meta"><li>Jan 2021 – May 2025</li><li>Binghamton, NY</li></ul>
+          </div>
+          <ul class="tl-points">
+            <li>Analyzed large-scale survey data with STATA, R and Python for faculty research on online tax and fee payment systems and on student mental health and diet, and conducted a systematic literature review on autism diagnosis.</li>
+            <li>Built automated data cleaning and analysis pipelines and co-authored peer-reviewed publications.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl-item">
+        <article class="card lift reveal tl-card">
+          <div>
+            <h3>Lecturer, PLSC 398: Social Data Analytics Using Python</h3>
+            <p class="tl-org">Binghamton University, Political Science Department</p>
+            <ul class="tl-meta"><li>Dec 2024 – Jan 2025</li><li>Binghamton, NY</li></ul>
+          </div>
+          <ul class="tl-points">
+            <li>Designed and taught an undergraduate course on cleaning, visualizing and modeling structured and unstructured data in Python.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="tl-item">
+        <article class="card lift reveal tl-card">
+          <div>
+            <h3>Data Analyst</h3>
+            <p class="tl-org">Binghamton University, Student Affairs Assessment</p>
+            <ul class="tl-meta"><li>Jan 2024 – Oct 2024</li><li>Binghamton, NY</li></ul>
+          </div>
+          <ul class="tl-points">
+            <li>Built ETL pipelines that integrate multi-source institutional data, and automated dashboards in R and Python for administrative planning.</li>
+          </ul>
+        </article>
+      </li>
+      </ol>
+    </div>
   </section>
 
   <section id="research" class="section wrap" aria-labelledby="research-title">
-    <h2 class="section-title" id="research-title"><span class="prompt" aria-hidden="true">&gt; </span>Research</h2>
-    <div class="prose">
-      <p>My dissertation, <em>A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy in Different Party Systems?</em>, introduces the Ideological Congruence Score and applies it to the United States and Turkey. The papers below develop its chapters. Citations are on <a href="https://scholar.google.com/citations?user=YVgWtDMAAAAJ&hl=en" rel="noopener" target="_blank">Google Scholar</a>.</p>
+    <div class="section-head">
+      <h2 class="section-title" id="research-title"><span class="prompt" aria-hidden="true">&gt; </span>Research</h2>
+      <p>Measuring party cohesion with language models, plus applied work in public policy and health.</p>
     </div>
-    <h3 class="sub">Working papers</h3>
-      <article class="paper">
-        <h4>A Computational Measurement for Party Cohesion: Ideological Congruence Score of Electoral Candidates</h4>
-        <p class="authors"><strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Research note, in preparation</p>
-        <figure><img src="/assets/img/ics-sentence-similarity.webp" width="1096" height="468" alt="Example of sentence similarity scoring: the sentence &#x27;That is a happy person&#x27; compared with three other sentences, with scores of 0.427, 0.966 and 0.323." loading="lazy" decoding="async"><figcaption>How sentence embeddings score semantic similarity, the building block of the Ideological Congruence Score.</figcaption></figure>
-        <details><summary>Read the abstract</summary><p>This research note proposes and implements an innovative computational approach to measuring party cohesion and conceptualizes as the ideological congruence between party&#x27;s ideological platform (manifesto) and the discourses of each nominated candidates. Traditional approaches focus on party discipline that rely on roll-call vote, party unity score and survey-based measures based on subjective perception. Moving beyond the traditional approaches, this study conceptualize party cohesion as an outcome of candidate nomination process and introduces a method that uses sentence transformer language models to compute ideological congruence score based on quantifying semantic similarity between party manifestos and candidates&#x27; public statements on X (Twitter). The proposed party cohesion measure, ideological congruence score (ICS) of electoral candidates, differentiates itself by capturing both elected and unelected candidates&#x27; ideological congruence to their party and provides a scalable continuous measure that allows intraparty, interparty comparison across different party systems. This paper aims to fill the gap in the literature on party cohesion that relies on existing measurement approaches and maps out the details of the computational methodology with empirical illustrations from Turkey and the United States. This approach expands the empirical scope of party cohesion and opens new avenues for comparative party politics.</p></details>
+    <div class="section-body">
+      <div class="prose">
+        <p>My dissertation, <em>A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy in Different Party Systems?</em>, introduces the Ideological Congruence Score and applies it to the United States and Turkey. The papers below develop its chapters. Citations are on <a href="https://scholar.google.com/citations?user=YVgWtDMAAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar</a>.</p>
+      </div>
+      <h3 class="sub">Working papers</h3>
+      <div class="papers">
+      <article class="card lift reveal paper featured">
+        <div>
+          <h4>A Computational Measurement for Party Cohesion: Ideological Congruence Score of Electoral Candidates</h4>
+          <p class="authors"><strong>Karakaya, M. F.</strong></p>
+          <p class="status">Research note, in preparation</p>
+          <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>This research note proposes and implements an innovative computational approach to measuring party cohesion and conceptualizes as the ideological congruence between party&#x27;s ideological platform (manifesto) and the discourses of each nominated candidates. Traditional approaches focus on party discipline that rely on roll-call vote, party unity score and survey-based measures based on subjective perception. Moving beyond the traditional approaches, this study conceptualize party cohesion as an outcome of candidate nomination process and introduces a method that uses sentence transformer language models to compute ideological congruence score based on quantifying semantic similarity between party manifestos and candidates&#x27; public statements on X (Twitter). The proposed party cohesion measure, ideological congruence score (ICS) of electoral candidates, differentiates itself by capturing both elected and unelected candidates&#x27; ideological congruence to their party and provides a scalable continuous measure that allows intraparty, interparty comparison across different party systems. This paper aims to fill the gap in the literature on party cohesion that relies on existing measurement approaches and maps out the details of the computational methodology with empirical illustrations from Turkey and the United States. This approach expands the empirical scope of party cohesion and opens new avenues for comparative party politics.</p></details>
+        </div>
+        <figure class="fig">
+          <div class="fig-box"><img src="/assets/img/ics-sentence-similarity.webp" width="1096" height="468" alt="Example of sentence similarity scoring: the sentence &#x27;That is a happy person&#x27; compared with three other sentences, with scores of 0.427, 0.966 and 0.323." loading="lazy" decoding="async"></div>
+          <figcaption>How sentence embeddings score semantic similarity, the building block of the Ideological Congruence Score.</figcaption>
+        </figure>
       </article>
-      <article class="paper">
-        <h4>A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy? An Ethnic Party from Turkey</h4>
-        <p class="authors"><strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Working paper, presented at MPSA 2024 with Robin Best</p>
-        <figure><img src="/assets/img/ics-turkey-provinces-2023.webp" width="1400" height="639" alt="Map of Turkey shaded by province, from white (0) to black (1), showing the average ideological congruence of candidates in 2023." loading="lazy" decoding="async"><figcaption>Average ideological congruence of candidates by province, 2023.</figcaption></figure>
-        <details><summary>Read the abstract</summary><p>When and how do political parties implement the broad-appeal strategy? I argue that political parties use the broad-appeal strategy based on constituent composition across electoral districts. Political parties need to balance party cohesion and electoral competition when they implement the broad-appeal strategy. This study aims to fill the gap in the literature by going beyond the dichotomous approach of whether appealing to a broader audience harms party cohesion or not. I explore what explains variation in party cohesion based on the percentage of core supporters across electoral districts. Moreover, I present an innovative measurement for party cohesion to assess the effects of the broad-appeal strategy based on the candidates&#x27; ideological congruence to party manifestos. The findings indicate that parties nominate ideologically more congruent candidates in electoral districts where the population percentage of core supporters is high and vice versa. To test the argument, I use an ethnic party from Turkey as a case to examine its broad-appeal nomination strategies for the 2015, 2018, and 2023 general elections.</p></details>
+      <article class="card lift reveal paper featured">
+        <div>
+          <h4>A Computational Approach to Party Cohesion: When Do Parties Use the Broad-Appeal Strategy? An Ethnic Party from Turkey</h4>
+          <p class="authors"><strong>Karakaya, M. F.</strong></p>
+          <p class="status">Working paper, presented at MPSA 2024 with Robin Best</p>
+          <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>When and how do political parties implement the broad-appeal strategy? I argue that political parties use the broad-appeal strategy based on constituent composition across electoral districts. Political parties need to balance party cohesion and electoral competition when they implement the broad-appeal strategy. This study aims to fill the gap in the literature by going beyond the dichotomous approach of whether appealing to a broader audience harms party cohesion or not. I explore what explains variation in party cohesion based on the percentage of core supporters across electoral districts. Moreover, I present an innovative measurement for party cohesion to assess the effects of the broad-appeal strategy based on the candidates&#x27; ideological congruence to party manifestos. The findings indicate that parties nominate ideologically more congruent candidates in electoral districts where the population percentage of core supporters is high and vice versa. To test the argument, I use an ethnic party from Turkey as a case to examine its broad-appeal nomination strategies for the 2015, 2018, and 2023 general elections.</p></details>
+        </div>
+        <figure class="fig">
+          <div class="fig-box"><img src="/assets/img/ics-turkey-provinces-2023.webp" width="1400" height="639" alt="Map of Turkey shaded by province, from white (0) to black (1), showing the average ideological congruence of candidates in 2023." loading="lazy" decoding="async"></div>
+          <figcaption>Average ideological congruence of candidates by province, 2023.</figcaption>
+        </figure>
       </article>
-      <article class="paper">
-        <h4>How do Parties Implement Broad-Appeal Strategies in U.S. Congressional Elections?</h4>
-        <p class="authors"><strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Working paper, presented at APSA 2024 with Robin Best</p>
-        <figure class="fig-tall"><img src="/assets/img/ics-us-house-2016.webp" width="1000" height="1140" alt="Two line charts of monthly mean Ideological Congruence Scores for 2016 congressional candidates, Democrats in blue and Republicans in red, each with a dashed party average around 0.4." loading="lazy" decoding="async"><figcaption>Monthly ideological congruence of Democratic and Republican candidates, 2016.</figcaption></figure>
-        <details><summary>Read the abstract</summary><p>This article examines the extent to which the Democratic and Republican parties implement broad-appeal strategies in Congressional elections. American political parties are notorious for their internal diversity and lack of cohesion. Among the many factors affecting party cohesion in the U.S. is the single-member-district plurality method of election, which encourages candidates to tailor their electoral appeals to their geographic constituencies and tends to reduce ideological cohesion. At the same time, American parties can also appear to be more ideologically unified than one might expect, particularly in recent years as the nationalization of elections has increased. Here, we draw on a form of semantic text analysis to investigate the extent to which Democratic and Republican Party Congressional candidates are ideologically cohesive across electoral districts, as well as the extent to which party cohesion is shaped by the number of party supporters across electoral districts. We draw on a unique computational approach to estimate the ideological distance between party manifestos and each Congressional candidate&#x27;s political discourse scraped from their Twitter profiles in the 2016, 2018, 2020, and 2022 Congressional elections, regardless of candidates&#x27; electoral victory or loser status. Our general expectation is that Congressional candidates running in electorally safe districts will be ideologically closer to their party than Congressional candidates running in competitive or volatile districts, where candidates are more likely to tailor their electoral appeals to the needs of the district. Our findings generally support this expectation. We do find less party cohesion in competitive, rather than safe, districts. These findings bear important implications for party strategies and ideological representation, suggesting that high numbers of safe districts encourage greater levels of party cohesion.</p></details>
+      <article class="card lift reveal paper featured">
+        <div>
+          <h4>How do Parties Implement Broad-Appeal Strategies in U.S. Congressional Elections?</h4>
+          <p class="authors"><strong>Karakaya, M. F.</strong></p>
+          <p class="status">Working paper, presented at APSA 2024 with Robin Best</p>
+          <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>This article examines the extent to which the Democratic and Republican parties implement broad-appeal strategies in Congressional elections. American political parties are notorious for their internal diversity and lack of cohesion. Among the many factors affecting party cohesion in the U.S. is the single-member-district plurality method of election, which encourages candidates to tailor their electoral appeals to their geographic constituencies and tends to reduce ideological cohesion. At the same time, American parties can also appear to be more ideologically unified than one might expect, particularly in recent years as the nationalization of elections has increased. Here, we draw on a form of semantic text analysis to investigate the extent to which Democratic and Republican Party Congressional candidates are ideologically cohesive across electoral districts, as well as the extent to which party cohesion is shaped by the number of party supporters across electoral districts. We draw on a unique computational approach to estimate the ideological distance between party manifestos and each Congressional candidate&#x27;s political discourse scraped from their Twitter profiles in the 2016, 2018, 2020, and 2022 Congressional elections, regardless of candidates&#x27; electoral victory or loser status. Our general expectation is that Congressional candidates running in electorally safe districts will be ideologically closer to their party than Congressional candidates running in competitive or volatile districts, where candidates are more likely to tailor their electoral appeals to the needs of the district. Our findings generally support this expectation. We do find less party cohesion in competitive, rather than safe, districts. These findings bear important implications for party strategies and ideological representation, suggesting that high numbers of safe districts encourage greater levels of party cohesion.</p></details>
+        </div>
+        <figure class="fig tall">
+          <div class="fig-box"><img src="/assets/img/ics-us-house-2016.webp" width="1000" height="1140" alt="Two line charts of monthly mean Ideological Congruence Scores for 2016 congressional candidates, Democrats in blue and Republicans in red, each with a dashed party average around 0.4." loading="lazy" decoding="async"></div>
+          <figcaption>Monthly ideological congruence of Democratic and Republican candidates, 2016.</figcaption>
+        </figure>
       </article>
-      <article class="paper">
+      </div>
+      <div class="paper-grid more-papers">
+      <article class="card lift reveal paper">
         <h4>Examining the Evolution of Online Tax and Fee Payment Systems</h4>
         <p class="authors">Jones, P. A., <strong>Karakaya, M. F.</strong>, &amp; Reitano, V.</p>
-        <p class="status meta">Under review, International Journal of Public Administration</p>
-        <details><summary>Read the abstract</summary><p>Subnational governments around the world collect property taxes and user fees through digital and non-digital methods... Collectively, these findings provide evidence for governments adopting digital innovations that benefit citizens and public service provision.</p></details>
+        <p class="status">Under review, International Journal of Public Administration</p>
+        <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>Subnational governments around the world collect property taxes and user fees through digital and non-digital methods... Collectively, these findings provide evidence for governments adopting digital innovations that benefit citizens and public service provision.</p></details>
       </article>
-      <article class="paper">
+      <article class="card lift reveal paper">
         <h4>Effects of Co-ethnic Terrorism on Ethnic Voting: Kurdish Voters in Turkey</h4>
         <p class="authors"><strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Working paper</p>
+        <p class="status">Working paper</p>
       </article>
-      <article class="paper">
+      <article class="card lift reveal paper">
         <h4>Party Vote Share and Cost of Voting: The 2020 House of Representatives Election</h4>
         <p class="authors"><strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Working paper</p>
+        <p class="status">Working paper</p>
       </article>
-    <h3 class="sub">Published articles</h3>
-      <article class="paper">
+      </div>
+      <h3 class="sub">Published articles</h3>
+      <div class="paper-grid">
+      <article class="card lift reveal paper">
         <h4>A Systematic Literature Review of Racial Disproportionality in Autism in the US</h4>
         <p class="authors">Kim, H., <strong>Karakaya, M. F.</strong>, Skinner, M., &amp; Baker, D.</p>
-        <p class="status meta">Journal of Autism and Developmental Disorders, 55(3), 1010–1030, 2025</p>
-        <details><summary>Read the abstract</summary><p>In recent years, the Autism and Developmental Disabilities Monitoring Network has observed a shift in racial disparities in autism... These findings prompt a closer look into the causes and implications of these disparities, offering the underlying issues within the current diagnostic system and highlighting the need for further research to ensure equal educational opportunities regardless of disabilities and race/ethnicity.</p></details>
+        <p class="status">Journal of Autism and Developmental Disorders, 55(3), 1010–1030, 2025</p>
+        <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>In recent years, the Autism and Developmental Disabilities Monitoring Network has observed a shift in racial disparities in autism... These findings prompt a closer look into the causes and implications of these disparities, offering the underlying issues within the current diagnostic system and highlighting the need for further research to ensure equal educational opportunities regardless of disabilities and race/ethnicity.</p></details>
       </article>
-      <article class="paper">
+      <article class="card lift reveal paper">
         <h4>Dental Anxiety and Its Association with Dietary Intake and Food Groups</h4>
         <p class="authors">Begdache, L., Ahmed, E., Malik, S., &amp; <strong>Karakaya, M. F.</strong></p>
-        <p class="status meta">Dentistry Journal, 11(10), 240, 2023</p>
-        <details><summary>Read the abstract</summary><p>Although there is an established connection between diet and mental health, the relationship between diet and dental anxiety has not been examined yet... This cross-sectional study provides proof of concept that dietary patterns are potentially associated with dental anxiety.</p></details>
+        <p class="status">Dentistry Journal, 11(10), 240, 2023</p>
+        <details><summary><span class="when-closed">Read the abstract</span><span class="when-open">Hide the abstract</span></summary><p>Although there is an established connection between diet and mental health, the relationship between diet and dental anxiety has not been examined yet... This cross-sectional study provides proof of concept that dietary patterns are potentially associated with dental anxiety.</p></details>
       </article>
+      </div>
+    </div>
   </section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <p class="footer-line">C:\&gt; Designed &amp; built by M. Furkan Karakaya, 2026</p>
     <ul class="footer-links">
       <li><a href="https://www.linkedin.com/in/muhammetfurkankarakaya" rel="noopener" target="_blank">LinkedIn</a></li>
       <li><a href="https://github.com/KarakayaBinghamton" rel="noopener" target="_blank">GitHub</a></li>
-      <li><a href="https://scholar.google.com/citations?user=YVgWtDMAAAAJ&hl=en" rel="noopener" target="_blank">Google Scholar</a></li>
+      <li><a href="https://scholar.google.com/citations?user=YVgWtDMAAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar</a></li>
       <li><a href="/KarakayaResumeAcademic.pdf">CV (PDF)</a></li>
       <li><a href="/privacy/">Privacy</a></li>
     </ul>
   </div>
 </footer>
-<script src="/assets/js/site.js" defer></script>
-<script src="/assets/js/visit.js" defer></script>
+<a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script src="/assets/js/site.js?v=2" defer></script>
+<script src="/assets/js/visit.js?v=2" defer></script>
 </body>
 </html>
