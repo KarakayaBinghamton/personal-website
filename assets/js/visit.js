@@ -57,8 +57,38 @@
       fetch(LOG_URL + "?" + q.toString(), { mode: "no-cors", credentials: "omit", keepalive: true }).catch(function () {});
     };
 
-    fetch(GEO_URL, { credentials: "omit", referrerPolicy: "no-referrer" })
-      .then(function (res) { return res.ok ? res.json() : {}; })
-      .then(send, function () { send({}); });
+    // Try each location provider in turn; log the visit even if all fail.
+    var normalize = {
+      "ipapi.co": function (d) {
+        return d && d.ip && !d.error ? { ip: d.ip, city: d.city, region: d.region, country_name: d.country_name, org: d.org } : null;
+      },
+      "ipwho.is": function (d) {
+        return d && d.success !== false && d.ip ? { ip: d.ip, city: d.city, region: d.region, country_name: d.country, org: d.connection && (d.connection.isp || d.connection.org) } : null;
+      },
+      "geojs.io": function (d) {
+        return d && d.ip ? { ip: d.ip, city: d.city, region: d.region, country_name: d.country, org: d.organization_name } : null;
+      }
+    };
+    var providers = [
+      { url: "https://ipapi.co/json/", map: normalize["ipapi.co"] },
+      { url: "https://ipwho.is/", map: normalize["ipwho.is"] },
+      { url: "https://get.geojs.io/v1/ip/geo.json", map: normalize["geojs.io"] }
+    ];
+    var lookup = function (i) {
+      if (i >= providers.length) { send({}); return; }
+      var done = false;
+      var next = function () { if (!done) { done = true; lookup(i + 1); } };
+      var timer = setTimeout(next, 4000);
+      fetch(providers[i].url, { credentials: "omit" })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (done) return;
+          var geo = null;
+          try { geo = providers[i].map(data); } catch (e) {}
+          if (geo) { done = true; clearTimeout(timer); send(geo); }
+          else { clearTimeout(timer); next(); }
+        }, function () { clearTimeout(timer); next(); });
+    };
+    lookup(0);
   } catch (e) { /* never break the page */ }
 })();
